@@ -1,1 +1,2 @@
-# semillero-2025-Athenas-Garc-a
+# Semillero-2025-Athenas-García
+En este repositorio se encuentran los retos semanales
